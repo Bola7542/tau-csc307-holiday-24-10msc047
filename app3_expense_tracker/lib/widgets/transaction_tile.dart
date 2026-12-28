@@ -46,7 +46,7 @@ class TransactionTile extends StatelessWidget {
           child: FittedBox(
             fit: BoxFit.scaleDown,
             child: Text(
-              isIncome ? '+$amount' : '-$amount',
+              isIncome ? '+ $amount' : '- $amount',
               style: text.titleMedium?.copyWith(
                 color: isIncome ? colors.primary : colors.onSurface,
                 fontWeight: FontWeight.w600,
