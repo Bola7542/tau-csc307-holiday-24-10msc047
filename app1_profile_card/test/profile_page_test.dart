@@ -1,6 +1,7 @@
 import 'package:app1_profile_card/data/profile.dart';
 import 'package:app1_profile_card/main.dart';
 import 'package:app1_profile_card/screens/profile_page.dart';
+import 'package:app1_profile_card/widgets/profile_banner.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -33,6 +34,19 @@ void main() {
     await tester.tap(find.byType(Switch));
     await tester.pumpAndSettle();
     expect(brightness(), Brightness.light);
+  });
+
+  testWidgets('the banner fills the width of a phone', (tester) async {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(390, 844);
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(const DigitalIdApp());
+    final strip = find.descendant(
+      of: find.byType(ProfileBanner),
+      matching: find.byType(ColoredBox),
+    );
+    expect(tester.getSize(strip.first).width, 390);
   });
 
   for (final (size, textScale) in const [

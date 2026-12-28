@@ -20,6 +20,7 @@ class ProfileBanner extends StatelessWidget {
     return Column(
       children: [
         SizedBox(
+          width: double.infinity,
           height: _stripHeight + _avatarRadius,
           child: Stack(
             alignment: Alignment.bottomCenter,
