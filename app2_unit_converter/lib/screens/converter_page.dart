@@ -127,7 +127,8 @@ class _ResultRow extends StatelessWidget {
           children: [
             Expanded(child: Text(unit.name, style: text.bodyLarge)),
             const SizedBox(width: 12),
-            Flexible(
+            Expanded(
+              flex: 2,
               child: Text(
                 '$result ${unit.symbol}',
                 textAlign: TextAlign.end,

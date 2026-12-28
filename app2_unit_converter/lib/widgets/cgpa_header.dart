@@ -19,10 +19,14 @@ class CgpaHeader extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              CircularProgressIndicator(
-                value: courses.cgpa / 5,
-                strokeWidth: 10,
-                backgroundColor: colors.surfaceContainerHighest,
+              // Inset by half the stroke, which is drawn outside the box.
+              Padding(
+                padding: const EdgeInsets.all(5),
+                child: CircularProgressIndicator(
+                  value: courses.cgpa / 5,
+                  strokeWidth: 10,
+                  backgroundColor: colors.surfaceContainerHighest,
+                ),
               ),
               Padding(
                 padding: const EdgeInsets.all(20),
