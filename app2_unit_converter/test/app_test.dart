@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 void main() {
   Future<void> openCgpa(WidgetTester tester) async {
-    await tester.pumpWidget(const StudentToolsApp());
+    await tester.pumpWidget(const CampusCalculatorApp());
     await tester.tap(find.text('CGPA'));
     await tester.pumpAndSettle();
   }
@@ -31,7 +31,7 @@ void main() {
   }
 
   testWidgets('converts while typing and explains bad input', (tester) async {
-    await tester.pumpWidget(const StudentToolsApp());
+    await tester.pumpWidget(const CampusCalculatorApp());
     await tester.tap(find.text('Temperature'));
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), '37');

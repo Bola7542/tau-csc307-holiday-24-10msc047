@@ -2,10 +2,10 @@ import 'package:material_ui/material_ui.dart';
 
 import 'screens/home_page.dart';
 
-void main() => runApp(const StudentToolsApp());
+void main() => runApp(const CampusCalculatorApp());
 
-class StudentToolsApp extends StatelessWidget {
-  const StudentToolsApp({super.key});
+class CampusCalculatorApp extends StatelessWidget {
+  const CampusCalculatorApp({super.key});
 
   ThemeData _themeFor(Brightness brightness) => ThemeData(
     colorScheme: ColorScheme.fromSeed(
@@ -18,7 +18,7 @@ class StudentToolsApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Student Tools',
+      title: 'Campus Calculator',
       debugShowCheckedModeBanner: false,
       theme: _themeFor(Brightness.light),
       darkTheme: _themeFor(Brightness.dark),
