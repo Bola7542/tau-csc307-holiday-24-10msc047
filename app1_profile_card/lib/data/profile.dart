@@ -12,8 +12,8 @@ const myProfile = Profile(
       'I am a Computer Science student who likes finding out how things work '
       'and then building my own version. Right now I am learning Flutter.',
   contacts: [
-    Contact(Icons.mail_outline, 'Email', 'EMAIL_TO_ADD'),
-    Contact(Icons.call_outlined, 'Phone', 'PHONE_TO_ADD'),
+    Contact(Icons.mail_outline, 'Email', 'bolaflash844@gmail.com'),
+    Contact(Icons.call_outlined, 'Phone', '08093307542'),
     Contact(Icons.terminal, 'GitHub', 'Bola7542'),
   ],
 );
